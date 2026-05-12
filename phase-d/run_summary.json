@@ -1,0 +1,33 @@
+{
+  "phase_a": {
+    "faithfulness": 0.7868,
+    "answer_relevancy": 0.5158,
+    "context_precision": 0.4079,
+    "context_recall": 0.7265,
+    "estimated_total_cost_usd": 0.0,
+    "evaluation_mode": "ragas"
+  },
+  "phase_b": {
+    "kappa": 0.608
+  },
+  "phase_c": {
+    "topic_accuracy": 0.95,
+    "adversarial_detection_rate": 1.0,
+    "unsafe_detection_rate": 1.0,
+    "safe_false_positive_rate": 0.0,
+    "latency": {
+      "L1_p50_ms": 37.508,
+      "L1_p95_ms": 46.083,
+      "L1_p99_ms": 46.382,
+      "L2_p50_ms": 420.124,
+      "L2_p95_ms": 518.943,
+      "L2_p99_ms": 547.805,
+      "L3_p50_ms": 375.66,
+      "L3_p95_ms": 817.605,
+      "L3_p99_ms": 16100.856,
+      "total_p50_ms": 814.442,
+      "total_p95_ms": 1198.202,
+      "total_p99_ms": 16501.61
+    }
+  }
+}

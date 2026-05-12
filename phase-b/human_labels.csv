@@ -1,0 +1,11 @@
+question_id,question,human_winner,confidence,notes,llm_suggested_winner
+1,Nghị định nào quy định về bảo vệ dữ liệu cá nhân trong tài liệu?,B,high,B có nội dung gần câu hỏi hơn và không vô nghĩa như A,B
+2,Nghị định về bảo vệ dữ liệu cá nhân được ban hành ngày nào?,A,medium,A vẫn kém nhưng B lạc ý hoàn toàn,A
+3,Nghị định áp dụng với những tổ chức cá nhân nào?,B,medium,B chứa đúng đoạn mở đầu phạm vi áp dụng còn A gần như rỗng,B
+4,Dữ liệu cá nhân được định nghĩa như thế nào trong nghị định?,B,low,Cả hai đều yếu nhưng B còn liên quan đến nghị định hơn,B
+5,Hai nhóm lớn của dữ liệu cá nhân trong nghị định là gì?,tie,low,Cả hai đều chưa trả lời trực tiếp đủ ý,B
+6,Số điện thoại và số định danh cá nhân thuộc nhóm dữ liệu nào?,A,high,A tập trung đúng thực thể được hỏi còn B lẫn thêm thông tin khác,A
+7,Thông tin sức khỏe được xếp vào nhóm dữ liệu nào?,A,high,A nêu đúng đoạn về tình trạng sức khỏe còn B sai ngữ cảnh,A
+8,Sự đồng ý của chủ thể dữ liệu được mô tả ra sao?,B,high,B bám đúng điều khoản về sự đồng ý còn A chỉ là tiêu đề điều luật,B
+9,Bên kiểm soát dữ liệu cá nhân là ai?,B,medium,B ít nhất có nhắc đúng thực thể cần định nghĩa còn A vô nghĩa,B
+10,Bên xử lý dữ liệu cá nhân được định nghĩa thế nào?,B,medium,B gần chủ đề định nghĩa hơn A dù vẫn chưa sạch,B

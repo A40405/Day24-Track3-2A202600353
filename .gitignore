@@ -1,0 +1,27 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+qdrant_data/
+*.egg-info/
+reports/
+*.log
+
+# Local / generated artifacts
+.venv/
+
+# Legacy Day 18 / non-Lab24 submission files kept local only
+ASSIGNMENT_GROUP.md
+ASSIGNMENT_INDIVIDUAL.md
+RUBRIC.md
+check_lab.py
+templates/
+tests/
+test_set.json
+main.py
+naive_baseline.py
+tools/test_ocr.png
+analysis/failure_analysis.md
+analysis/group_report.md
+analysis/reflections/reflection_TEMPLATE.md

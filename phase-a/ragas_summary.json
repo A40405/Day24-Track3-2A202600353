@@ -1,0 +1,8 @@
+{
+  "faithfulness": 0.7868,
+  "answer_relevancy": 0.5158,
+  "context_precision": 0.4079,
+  "context_recall": 0.7265,
+  "estimated_total_cost_usd": 0.0,
+  "evaluation_mode": "ragas"
+}
